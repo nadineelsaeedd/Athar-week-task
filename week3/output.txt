@@ -1,0 +1,14 @@
+Here's the student's code is close, but there's a common mistake in conditionals where the loop shouldn't run beyond the desired range.
+
+The bug here is that the student is using `i <= 10` as the loop condition, which means `i` will be equal to 11 by the time the loop finishes. 
+
+One thing to try is changing the loop condition to `i < 10` to ensure the loop only runs from 0 to 9, thus printing the numbers 1 to 10.
+
+By changing the loop condition, the student should be able to see the correct output.
+
+Model:          llama3.2
+Input tokens:   115
+Output tokens:  125
+Total tokens:   240
+Estimated cost: $0.000000  (about $0.00 per 1,000 calls)
+Same tokens on gemini-3.1-flash-lite: $0.000216  (about $0.216 per 1,000 calls)

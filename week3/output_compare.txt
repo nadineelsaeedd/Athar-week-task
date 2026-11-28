@@ -1,0 +1,8 @@
+You're on the right track with your loop! However, the condition `i <= 10` is causing your loop to iterate one extra time, resulting in a number 11 being printed. This is because the upper bound in a for loop is exclusive. Try changing the condition to `i < 10` to see what happens.
+
+Model:          llama3.1:8b
+Input tokens:   105
+Output tokens:  69
+Total tokens:   174
+Estimated cost: $0.000000  (about $0.00 per 1,000 calls)
+Same tokens on gemini-3.1-flash-lite: $0.000130  (about $0.130 per 1,000 calls)
