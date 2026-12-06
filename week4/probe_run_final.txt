@@ -1,0 +1,21 @@
+
+=== deadlines.csv saved from Excel (UTF-8 with BOM)
+    {'student_code': 'S001', 'lab': 'Lab1', 'submitted_at': '2026-11-20 22:00', 'days_late': 0, 'raw_score': 80.0, 'final_score': 80, 'status': 'on_time'}
+
+=== row with no score cell at all
+    {'student_code': 'S001', 'lab': 'Lab1', 'submitted_at': '2026-11-20 22:00', 'days_late': 0, 'raw_score': 80.0, 'final_score': 80, 'status': 'on_time'}
+    {'student_code': 'S002', 'lab': 'Lab1', 'submitted_at': '2026-11-20 22:00', 'days_late': None, 'raw_score': None, 'final_score': None, 'status': 'missing_score'}
+
+=== one mistyped date among good rows
+    {'student_code': 'S001', 'lab': 'Lab1', 'submitted_at': '2026-11-20 22:00', 'days_late': 0, 'raw_score': 80.0, 'final_score': 80, 'status': 'on_time'}
+    {'student_code': 'S002', 'lab': 'Lab1', 'submitted_at': '20/11/2026 22:00', 'days_late': None, 'raw_score': 90.0, 'final_score': None, 'status': 'invalid_timestamp'}
+
+=== two submissions in the same minute
+    {'student_code': 'S001', 'lab': 'Lab1', 'submitted_at': '2026-11-20 22:00', 'days_late': 0, 'raw_score': 95.0, 'final_score': 95, 'status': 'on_time'}
+
+=== lab listed twice in deadlines.csv
+    CRASH: ValueError: Duplicate deadline for lab 'Lab1'
+
+=== command line, mistyped file name
+    exit code: 1
+    last line of error: FileNotFoundError: [Errno 2] No such file or directory: 'submision.csv'

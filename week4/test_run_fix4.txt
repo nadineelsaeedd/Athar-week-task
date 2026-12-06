@@ -1,0 +1,17 @@
+..........................F                                              [100%]
+=================================== FAILURES ===================================
+_________________ test_problem5_duplicate_deadline_is_an_error _________________
+
+tmp_path = PosixPath('/private/var/folders/3k/5d7kts0s1bb1m7vqxjk0729h0000gn/T/pytest-of-nadineelsaeed/pytest-19/test_problem5_duplicate_deadli0')
+
+    def test_problem5_duplicate_deadline_is_an_error(tmp_path):   # rule 12
+        d = tmp_path / "d.csv"
+        d.write_text("lab,deadline\nLab1,2026-11-22 23:59\nLab1,2026-11-20 23:59\n")
+>       with pytest.raises(ValueError, match="Lab1"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_v2_real_world_inputs.py:85: Failed
+=========================== short test summary info ============================
+FAILED tests/test_v2_real_world_inputs.py::test_problem5_duplicate_deadline_is_an_error
+1 failed, 26 passed in 0.08s

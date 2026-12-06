@@ -1,0 +1,3 @@
+one-digit hour '2026-11-20 9:05'    -> status=invalid_timestamp, raw_score=80.0, final=None
+bad date AND blank score            -> status=invalid_timestamp, raw_score=None, final=None
+bad row first, valid row second     -> status=on_time, raw_score=80.0, final=80

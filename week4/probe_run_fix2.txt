@@ -1,0 +1,1 @@
+Row '2,S002,Lab1' (time and score cells missing) -> CRASH: AttributeError 'NoneType' object has no attribute 'strip'

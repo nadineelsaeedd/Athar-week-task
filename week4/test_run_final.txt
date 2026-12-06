@@ -1,0 +1,35 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.0, pytest-9.2.0, pluggy-1.7.0 -- /Users/nadineelsaeed/Documents/Athar tarining program/week 4/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nadineelsaeed/Documents/Athar tarining program/week 4
+collecting ... collected 27 items
+
+tests/test_lab_checker.py::test_load_deadlines_returns_datetimes PASSED  [  3%]
+tests/test_lab_checker.py::test_one_row_per_student_per_lab PASSED       [  7%]
+tests/test_lab_checker.py::test_each_case[S001-Lab1] PASSED              [ 11%]
+tests/test_lab_checker.py::test_each_case[S002-Lab1] PASSED              [ 14%]
+tests/test_lab_checker.py::test_each_case[S003-Lab1] PASSED              [ 18%]
+tests/test_lab_checker.py::test_each_case[S004-Lab1] PASSED              [ 22%]
+tests/test_lab_checker.py::test_each_case[S005-Lab1] PASSED              [ 25%]
+tests/test_lab_checker.py::test_each_case[S006-Lab1] PASSED              [ 29%]
+tests/test_lab_checker.py::test_each_case[S007-Lab1] PASSED              [ 33%]
+tests/test_lab_checker.py::test_each_case[S008-Lab1] PASSED              [ 37%]
+tests/test_lab_checker.py::test_each_case[S009-Lab1] PASSED              [ 40%]
+tests/test_lab_checker.py::test_each_case[S010-Lab1] PASSED              [ 44%]
+tests/test_lab_checker.py::test_each_case[S011-Lab3] PASSED              [ 48%]
+tests/test_lab_checker.py::test_each_case[S001-Lab2] PASSED              [ 51%]
+tests/test_lab_checker.py::test_each_case[S012-Lab2] PASSED              [ 55%]
+tests/test_lab_checker.py::test_raw_score_and_timestamp_are_cleaned PASSED [ 59%]
+tests/test_lab_checker.py::test_report_sorted_by_lab_then_student PASSED [ 62%]
+tests/test_lab_checker.py::test_write_report_columns PASSED              [ 66%]
+tests/test_lab_checker.py::test_command_line_runs_and_prints_summary PASSED [ 70%]
+tests/test_v2_real_world_inputs.py::test_problem1_excel_bom_in_deadlines PASSED [ 74%]
+tests/test_v2_real_world_inputs.py::test_problem1_excel_bom_in_submissions PASSED [ 77%]
+tests/test_v2_real_world_inputs.py::test_problem2_missing_score_cell PASSED [ 81%]
+tests/test_v2_real_world_inputs.py::test_problem2_missing_time_cell PASSED [ 85%]
+tests/test_v2_real_world_inputs.py::test_problem3_bad_timestamp_does_not_stop_report PASSED [ 88%]
+tests/test_v2_real_world_inputs.py::test_problem3_bad_timestamp_does_not_replace_valid_one PASSED [ 92%]
+tests/test_v2_real_world_inputs.py::test_problem4_same_minute_later_row_counts PASSED [ 96%]
+tests/test_v2_real_world_inputs.py::test_problem5_duplicate_deadline_is_an_error PASSED [100%]
+
+============================== 27 passed in 0.08s ==============================
