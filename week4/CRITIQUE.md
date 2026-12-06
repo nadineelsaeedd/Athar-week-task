@@ -160,8 +160,6 @@ I checked every new test both ways: it failed on Copilot's first draft and passe
 **Not changed:** a mistyped file name, and a duplicate deadline on the command line, still show a full Python traceback. The last line of the traceback is clear, so I left this as a known limitation rather than add more code.
 
 ### Reflection
-_Draft: rewrite in your own words._
-
 - **The first draft was impressive.** Copilot's code passed all 19 tests I had written in advance, including the two rules I expected it to get wrong: rounding halves up, and "exactly 72 hours is still late". If I had only run my own tests, I would have shipped it.
 - **Every problem was outside the tests, in real-world input.** These were Excel files, short rows, mistyped dates, same-minute resubmissions and a duplicated deadline. None of them is exotic in a department. All five were assumptions the code made without saying so, and two of them (ties and duplicates) were gaps in my own spec as well.
 - **How I asked mattered.**

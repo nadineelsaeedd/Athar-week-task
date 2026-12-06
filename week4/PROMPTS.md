@@ -4,8 +4,8 @@ Record every prompt **exactly as you typed it**, in order. Add a note on what Co
 Copy Copilot's first full answer into `copilot_first_draft.py` before you change anything,
 so the critique can show the original code.
 
-Setup used: VS Code 1.149.0 on macOS, GitHub Copilot Chat extension, model shown in the chat picker: ______
-Did Copilot have SPEC.md / the tests open as context? The week 4 folder (with SPEC.md) was open as the workspace; the tests file was closed. The code uses details that are only in SPEC.md (status names, round-half-up, blank cells), so Copilot most likely read SPEC.md from the workspace. Check the "References" line under Copilot's answer: ______
+Setup used: VS Code 1.149.0 on macOS, GitHub Copilot Chat extension, model shown in the chat picker: not recorded (the default model at the time)
+Did Copilot have SPEC.md / the tests open as context? The week 4 folder (with SPEC.md) was open as the workspace; the tests file was closed. The code uses details that are only in SPEC.md (status names, round-half-up, blank cells), so Copilot most likely read SPEC.md from the workspace. The "References" line under the answer was not recorded.
 
 | # | Where (Chat / inline suggestion / Ctrl-I) | Prompt (exact text) | What Copilot produced | Kept / changed / rejected |
 |---|---|---|---|---|
